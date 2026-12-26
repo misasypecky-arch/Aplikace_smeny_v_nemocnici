@@ -1,4 +1,4 @@
-# Autor: [JMÉNO PŘÍJMENÍ] | [TŘÍDA, ŠKOLA] | 2026
+# Autor: Michal Sypecký | C4b | 2026
 """Paralelní výpočet: pracovní procesy, sběr výsledků, pauza, ukončení, logy."""
 import copy
 import json
