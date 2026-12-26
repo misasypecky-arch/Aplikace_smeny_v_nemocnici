@@ -1,4 +1,4 @@
-# Autor: [JMÉNO PŘÍJMENÍ] | [TŘÍDA, ŠKOLA] | 2026
+# Autor: Michal Sypecký | C4b | 2026
 """Pravidla plánování a prohledávání do hloubky (backtracking).
 
 Rozpis = seznam slotů; slot 0 = 1D, slot 1 = 1N, slot 2 = 2D, ...
