@@ -1,0 +1,21 @@
+{
+  "_author": "[JMÉNO PŘÍJMENÍ]",
+  "days": 7,
+  "workers": 4,
+  "mode": "limit",
+  "limit": 5,
+  "timeout": 10,
+  "max_consecutive_days": 3,
+  "require_attested": true,
+  "doctors_per_shift": {"D": 1, "N": 1},
+  "doctors": [
+    {"name": "Novak", "attested": true, "max_shifts": 4},
+    {"name": "Svobodova", "attested": true, "max_shifts": 4, "vacation": [3, 4]},
+    {"name": "Dvorak", "attested": true, "max_shifts": 4, "prefer_off": ["6D", "6N"]},
+    {"name": "Cerna", "attested": true, "max_shifts": 3, "unavailable": ["1N", "2N"]},
+    {"name": "Prochazka", "attested": false, "max_shifts": 3},
+    {"name": "Kucera", "attested": false, "max_shifts": 3}
+  ],
+  "forbidden_together": [["Prochazka", "Kucera"]],
+  "forbidden_successive": [["Novak", "Kucera"]]
+}
