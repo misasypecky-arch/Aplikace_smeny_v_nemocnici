@@ -1,5 +1,5 @@
 # Plánování směn v malé nemocnici
-Autor: [JMÉNO PŘÍJMENÍ], [TŘÍDA, ŠKOLA]. · 2026
+Autor: Michal Sypecký, C4b. · 2026
 
 Vyžaduje jen Python 3.9+ včetně tkinter (na Linuxu balíček `python3-tk`), žádné další balíčky.
 
