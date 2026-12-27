@@ -1,4 +1,4 @@
-# Autor: [JMÉNO PŘÍJMENÍ] | [TŘÍDA, ŠKOLA] | 2026
+# Autor: Michal Sypecký | C4b | 2026
 """Okno aplikace (tkinter). Spuštění: python src/gui.py [konfigurace.json]"""
 import copy
 import csv
