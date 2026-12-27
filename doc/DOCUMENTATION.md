@@ -150,11 +150,10 @@ Git: `git init`, `git add .`, `git commit -m "Verze 1.0"`.
 
 Ruční ověření: režim „Najít všechny možné rozpisy“ → Spustit hledání → Pozastavit (počet prozkoumaných možností se přestane měnit) → Pokračovat → Začít znovu → Ukončit aplikaci (po zavření okna nezůstane žádný proces Pythonu).
 
-## 10. Známé problémy a verze
+## 10. Známé problémy 
 - Počet řešení roste exponenciálně; režim „všechny rozpisy“ může trvat velmi dlouho a zabrat místo na disku.
 - Kontrola pravidel odhalí jen zjevné příčiny.
 - Pravidla nenavazují na předchozí období; nehlídá se minimum služeb ani spravedlivé rozdělení.
 - Po pádu procesu se jeho úkol nepřiděluje znovu; výsledky pak nemusí být úplné.
 - Ukončení nebo restart může trvat až několik sekund.
 - Pořadí nalezených rozpisů se může mezi běhy lišit.
-- Verze 1.0 (25. 12. 2026): první ucelená verze.
