@@ -21,7 +21,6 @@ smeny/
 ├── src/       model.py  solver.py  engine.py  gui.py   (vlastní kód)
 ├── lib/       místo pro převzatý kód (nepoužito)
 ├── config/    config.json                              (lékaři a pravidla)
-├── test/      test_scheduler.py
 ├── runs/      vzniká za běhu: logy a nalezené rozpisy (není v Gitu)
 └── README.md  .gitignore
 ```
